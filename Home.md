@@ -1,3 +1,4 @@
 Welcome to the nerf_and_beyond_docs wiki!
 
-Some casual discussions will be accumulated here.
+## Feature detection
+* Discussion notes from 2023.5.15: [link](https://github.com/yangjiheng/nerf_and_beyond_docs/wiki/%E5%B8%A6%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%AE%97%E6%B3%95%E7%9A%84%E7%89%B9%E5%BE%81%E7%82%B9%E6%8F%90%E5%8F%96%E7%9A%84%E6%96%B9%E5%BC%8F)
