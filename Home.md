@@ -5,3 +5,4 @@ Welcome to the nerf_and_beyond_docs wiki!
 
 ## Demo production
 * Generating result demo effects [link](https://github.com/yangjiheng/nerf_and_beyond_docs/wiki/%E7%94%9F%E6%88%90%E8%A7%86%E9%A2%91%E6%95%88%E6%9E%9C%E5%AF%B9%E6%AF%94%E7%9A%84%E5%B7%A5%E5%85%B7)
+* Geneerating demo video with auto audio [link](https://github.com/yangjiheng/nerf_and_beyond_docs/wiki/%E7%94%9F%E6%88%90%E5%B8%A6%E8%AF%AD%E9%9F%B3%E7%9A%84%E8%A7%86%E9%A2%91%E5%88%B6%E4%BD%9C)
