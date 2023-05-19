@@ -1,0 +1,1 @@
+关于这个3.10版本错误问题，解决问题并不困难，在colab菜单栏tool选项中选择命令行，命令行中使用 use fallback version就可以回退到3.9版本python，正常使用了。
